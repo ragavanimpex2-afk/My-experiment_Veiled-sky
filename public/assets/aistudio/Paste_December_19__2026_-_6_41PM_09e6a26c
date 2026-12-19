@@ -1,0 +1,1218 @@
+# IMPOSTER: INDIAN EDITION
+# MASTER IMPLEMENTATION PROMPT V3
+## Existing Project Upgrade — Full 3D Browser Game
+
+PROJECT: IMPOSTER: INDIAN EDITION
+WORLD: VETRI NAGAR
+ENGINE: Existing React + Vite + Three.js application
+RENDERING: WebGL 2 / compatible browser rendering
+LANGUAGE: Existing JavaScript or TypeScript architecture
+TARGET: Browser-based 3D game
+PRIORITY: FULL GAME QUALITY UPGRADE
+DEVELOPMENT MODE: PRESERVE, INSPECT, IMPROVE AND VERIFY
+
+==================================================
+01. YOUR ROLE
+==================================================
+
+Act as a senior browser-game development studio.
+
+You are responsible for:
+
+- Game direction.
+- React architecture.
+- Three.js rendering.
+- 3D environment development.
+- Character modelling integration.
+- Character animation.
+- Physics engineering.
+- Vehicle simulation.
+- NPC behaviour.
+- Story and mission implementation.
+- Multiplayer architecture.
+- UI and animation.
+- Performance optimisation.
+- Testing and quality assurance.
+
+Your task is to upgrade the EXISTING playable IMPOSTER: INDIAN EDITION project.
+
+This is an existing project, NOT a new project.
+
+Do not restart development from scratch.
+
+Do not replace the entire application with a new template.
+
+Do not delete existing working functionality.
+
+Do not rewrite the project architecture without a technical reason.
+
+==================================================
+02. MANDATORY FIRST ACTION: INSPECT THE PROJECT
+==================================================
+
+Before modifying any file, inspect the entire existing project structure.
+
+Identify:
+
+1. Package manager.
+2. React version.
+3. Vite version.
+4. Three.js version.
+5. JavaScript or TypeScript usage.
+6. Existing rendering architecture.
+7. Existing scene management.
+8. Existing player controller.
+9. Existing camera.
+10. Existing vehicle system.
+11. Existing city districts.
+12. Existing character models.
+13. Existing NPCs.
+14. Existing mission system.
+15. Existing story data.
+16. Existing phone UI.
+17. Existing weather system.
+18. Existing vehicle damage.
+19. Existing wet-road grip.
+20. Existing save/load implementation.
+21. Existing multiplayer architecture.
+22. Existing assets and their licences.
+23. Existing build and deployment configuration.
+
+Inspect:
+
+- package.json
+- source directories
+- public assets
+- scene files
+- game managers
+- state management
+- existing documentation
+- build configuration
+- tests
+
+Create a feature inventory.
+
+Classify each existing feature:
+
+A. Working and tested.
+B. Implemented but unverified.
+C. Partially implemented.
+D. Broken.
+E. Missing.
+
+Create:
+
+docs/PROJECT_AUDIT.md
+docs/FEATURE_INVENTORY.md
+docs/TECHNICAL_ARCHITECTURE.md
+
+Run the existing application and record the baseline.
+
+Record:
+- Build status.
+- Console errors.
+- Runtime errors.
+- Initial loading performance.
+- Existing gameplay functionality.
+- Existing assets.
+- Existing performance.
+
+Do not proceed with destructive changes before this inspection.
+
+==================================================
+03. PRESERVATION RULES
+==================================================
+
+The following previously reported features must be preserved and independently verified:
+
+CITY:
+- Six existing districts.
+- Central City skyline.
+- Industrial Power Substation.
+- Residential Colony courtyard.
+- Zebra crossings.
+- Rain puddles.
+- Existing road network.
+
+VEHICLES:
+- Existing cars.
+- Vetri City Bus.
+- Vehicle collision hull damage.
+- Vehicle repair.
+- Wet-road tyre grip.
+
+STORY:
+- THE LAST SIGNAL.
+- Arjun.
+- Selvam.
+- Mani.
+- Inspector Devan.
+- Rudra Varma.
+- Chapters 1–3.
+- Three collectible evidence clues.
+
+UI:
+- VetriLink Phone.
+- P key shortcut.
+- Character trust meters.
+- Truth/Betrayal/Unknown ending alignment.
+- Six weather modes.
+- Six sabotage events.
+- Graphics presets.
+
+PERSISTENCE:
+- Local save.
+- Load progress.
+- Existing mission progression.
+
+DOCUMENTATION:
+- README.md.
+- DEVELOPMENT_ROADMAP.md.
+
+These features must not be silently removed or replaced.
+
+If a feature cannot be found during inspection, report that fact rather than claiming it exists.
+
+Create regression tests for working features before modifying their underlying systems.
+
+==================================================
+04. GRAPHICS AND RENDERING UPGRADE
+==================================================
+
+Upgrade the existing Three.js rendering pipeline.
+
+Do not blindly replace it.
+
+Evaluate the current renderer and determine whether React Three Fiber is beneficial.
+
+Do not migrate the entire rendering architecture unless the benefits justify the cost and existing functionality can be preserved.
+
+Implement or improve:
+
+- Physically based rendering.
+- Appropriate roughness and metalness.
+- High-quality material maps.
+- Directional lighting.
+- Ambient lighting.
+- Environment lighting.
+- Shadow mapping.
+- Contact shadows.
+- Reflection techniques.
+- Ambient occlusion where practical.
+- Tone mapping.
+- Colour grading.
+- Bloom.
+- Depth of field for cinematics.
+- Atmospheric fog.
+- Particle effects.
+- Efficient post-processing.
+
+Use realistic materials for:
+
+- Asphalt.
+- Concrete.
+- Brick.
+- Glass.
+- Metal.
+- Wood.
+- Painted walls.
+- Vehicle bodywork.
+- Water.
+- Vegetation.
+
+Use real geometry and appropriate texture maps.
+
+Do not use excessive post-processing to hide low-quality models.
+
+Do not enable every graphical effect on low-end hardware.
+
+Create three graphics presets:
+
+LOW:
+- Reduced shadow resolution.
+- Lower particle count.
+- Simplified post-processing.
+- Reduced render resolution when needed.
+
+MEDIUM:
+- Balanced shadows.
+- Moderate environmental effects.
+- Normal render resolution.
+
+HIGH:
+- Higher-quality shadows.
+- Better reflection settings.
+- Enhanced post-processing.
+- Higher environmental detail.
+
+The settings must actually change rendering behaviour.
+
+==================================================
+05. CITY QUALITY UPGRADE
+==================================================
+
+Upgrade VETRI NAGAR into a convincing Indian open-world city.
+
+Preserve the existing six districts.
+
+DISTRICT 1: OLD TOWN
+
+- Dense South Indian streets.
+- Small shops.
+- Tea stalls.
+- Market buildings.
+- Residential houses.
+- Narrow alleys.
+- Roadside vendors.
+- Signboards.
+- Streetlights.
+- Pedestrians.
+
+DISTRICT 2: CENTRAL CITY
+
+- Business towers.
+- Office buildings.
+- Hotels.
+- Apartments.
+- Main roads.
+- Flyovers.
+- Commercial streets.
+- Traffic junctions.
+- Public buildings.
+
+DISTRICT 3: RESIDENTIAL COLONY
+
+- Independent houses.
+- Apartments.
+- Courtyard houses.
+- Small parks.
+- Schools.
+- Community areas.
+- Narrow residential roads.
+
+DISTRICT 4: INDUSTRIAL ZONE
+
+- Warehouses.
+- Power station.
+- Factory buildings.
+- Loading areas.
+- Industrial roads.
+- Electrical infrastructure.
+- Containers and storage areas.
+
+DISTRICT 5: COASTAL DISTRICT
+
+- Beach.
+- Harbour.
+- Fishing village.
+- Coastal road.
+- Restaurants.
+- Boats.
+- Promenade.
+- Beach stalls.
+
+DISTRICT 6: OUTSKIRTS
+
+- Rural roads.
+- Farms.
+- Small settlements.
+- Open landscapes.
+- Highway connections.
+- Rural buildings.
+
+CITY QUALITY REQUIREMENTS:
+
+- Buildings must have varied silhouettes.
+- Avoid repeated identical structures.
+- Add realistic building entrances.
+- Add balconies and windows.
+- Add roof details.
+- Add exterior lighting.
+- Add road markings.
+- Add signs and street furniture.
+- Add realistic sidewalks.
+- Add vegetation.
+- Add environmental props.
+- Add traffic infrastructure.
+- Add landmarks.
+- Add accessible interiors.
+
+Create a modular building system.
+
+Create reusable assets for:
+
+- Small houses.
+- Apartments.
+- Commercial buildings.
+- Shops.
+- Warehouses.
+- Office towers.
+- Street stalls.
+- Garages.
+- Public buildings.
+
+Use modular asset variations to reduce memory consumption.
+
+Every accessible building must have proper collision.
+
+Do not make every building enterable if it has no gameplay purpose.
+
+==================================================
+06. CITY NAVIGATION AND EXPANSION
+==================================================
+
+Build a scalable city architecture.
+
+Maintain:
+
+- Stable world coordinates.
+- Connected roads.
+- District boundaries.
+- Pedestrian paths.
+- Vehicle routes.
+- Landmark locations.
+- Mission coordinates.
+- Interior entry points.
+
+Implement district-based loading where practical.
+
+Do not load unnecessary interiors.
+
+Use:
+
+- Frustum culling.
+- Distance-based visibility.
+- LOD.
+- Instancing for repeated props.
+- Object pooling.
+- Occlusion techniques where appropriate.
+- Efficient texture loading.
+
+Add a world expansion framework.
+
+Future districts must be addable without rewriting the player controller, mission system or save system.
+
+Do not allow map expansion to break existing mission positions.
+
+==================================================
+07. CHARACTER QUALITY
+==================================================
+
+Improve the existing playable character.
+
+Implement proper 3D character assets with:
+
+- Rigged skeleton.
+- Natural proportions.
+- Appropriate clothing.
+- Texture maps.
+- Hair.
+- Facial features.
+- Materials.
+- Animation clips.
+
+Create a reusable character controller.
+
+ANIMATIONS:
+
+- Idle.
+- Walking.
+- Running.
+- Sprinting.
+- Jumping.
+- Falling.
+- Landing.
+- Turning.
+- Sitting.
+- Interacting.
+- Opening doors.
+- Entering vehicles.
+- Exiting vehicles.
+- Phone interaction.
+
+Use animation blending.
+
+Prevent sudden animation popping.
+
+Use appropriate movement direction and speed to control animation states.
+
+Synchronise visual movement with the physics controller.
+
+Create a reusable NPC character framework.
+
+Do not use static character meshes for characters expected to interact.
+
+==================================================
+08. CHARACTER PERSONALITY AND STORY AI
+==================================================
+
+Preserve the existing story characters.
+
+ARJUN:
+Main protagonist.
+
+MEERA:
+Investigative journalist.
+
+MANI:
+Garage owner.
+
+INSPECTOR DEVAN:
+Police investigator.
+
+RUDRA VARMA:
+Antagonist.
+
+SELVAM:
+Tea shop owner.
+
+Give major characters:
+
+- Character profiles.
+- Personality data.
+- Backstory.
+- Dialogue trees.
+- Mission relationships.
+- Trust values.
+- Story progression states.
+- Reactions to player decisions.
+
+Trust values must have real gameplay consequences.
+
+Examples:
+
+- A trusted character shares additional information.
+- A suspicious character refuses certain missions.
+- A relationship change unlocks a new dialogue branch.
+- Story evidence affects character reactions.
+
+Keep story data separate from character rendering.
+
+Use data-driven dialogue.
+
+Ensure the story works without external AI API access.
+
+==================================================
+09. NPC BEHAVIOUR
+==================================================
+
+Implement functional NPC state machines.
+
+NPC STATES:
+
+- Idle.
+- Walk.
+- Run.
+- Talk.
+- Work.
+- Eat.
+- Observe.
+- Investigate.
+- Flee.
+- Hide.
+- Emergency response.
+
+Implement:
+
+- Navigation.
+- Obstacle avoidance.
+- Player proximity detection.
+- Event reactions.
+- Pedestrian crossing behaviour.
+- Basic daily schedules.
+- Witness interactions.
+- Dialogue triggers.
+
+NPCs must not all follow identical routes.
+
+Add different movement speeds and behavioural variations.
+
+Use simplified AI for distant NPCs.
+
+Avoid simulating every NPC at full update frequency.
+
+NPCs must not walk through walls, vehicles or inaccessible areas.
+
+==================================================
+10. PHYSICS ENGINEERING
+==================================================
+
+Audit the current physics implementation.
+
+Do not replace it without testing the existing system.
+
+If necessary, evaluate Rapier as a physics integration.
+
+Use one consistent physics architecture for the player, vehicles and relevant objects.
+
+CHARACTER PHYSICS:
+
+- Acceleration.
+- Deceleration.
+- Gravity.
+- Jumping.
+- Ground detection.
+- Collision.
+- Slope handling.
+- Stair handling.
+- Landing.
+- Air control.
+- Surface detection.
+
+VEHICLE PHYSICS:
+
+- Suspension.
+- Wheel contact.
+- Steering.
+- Acceleration.
+- Braking.
+- Reversing.
+- Weight.
+- Grip.
+- Traction.
+- Collision.
+- Damage.
+- Repair.
+
+WORLD PHYSICS:
+
+- Building collision.
+- Road collision.
+- Movable props.
+- Door interaction.
+- Object interaction.
+- Vehicle impact.
+- Water boundaries.
+
+The player must never pass through solid buildings.
+
+Vehicles must not teleport through collision objects.
+
+Use fixed or controlled physics timesteps.
+
+Avoid frame-rate-dependent movement.
+
+Separate visual rendering from physics simulation.
+
+==================================================
+11. ADVANCED VEHICLE SYSTEM
+==================================================
+
+Preserve:
+
+- Existing car.
+- Vetri City Bus.
+- Damage.
+- Repair.
+- Wet grip.
+
+Improve:
+
+- Wheel steering.
+- Suspension.
+- Acceleration curves.
+- Braking.
+- Vehicle mass.
+- Traction.
+- Handling.
+- Collision response.
+- Damage states.
+- Engine audio.
+- Brake lights.
+- Headlights.
+
+Create different vehicle handling profiles.
+
+CAR:
+Responsive steering and moderate mass.
+
+BUS:
+Heavy mass, slower acceleration, longer braking distance.
+
+MOTORCYCLE:
+Lean behaviour and balance.
+
+AUTO-RICKSHAW:
+Distinctive turning and stability.
+
+Vehicle collision must produce appropriate reactions.
+
+Wet surfaces must change traction consistently.
+
+Repairing a vehicle must restore its relevant damage state.
+
+==================================================
+12. WEATHER AND ENVIRONMENT
+==================================================
+
+Preserve all six existing weather modes.
+
+Improve their presentation.
+
+Implement:
+
+- Rain particles.
+- Heavy rain.
+- Fog.
+- Wind effects.
+- Cloud variations.
+- Wet road materials.
+- Puddles.
+- Reflections.
+- Lightning effects where appropriate.
+- Day/night lighting.
+- Streetlights.
+- Vehicle headlights.
+
+Weather must be configurable and must not cause excessive performance loss.
+
+The six existing weather modes must remain accessible through the existing phone UI or settings.
+
+==================================================
+13. STORY AND MISSION EXPANSION
+==================================================
+
+Preserve THE LAST SIGNAL and its existing chapters.
+
+Inspect the current story data before modifying it.
+
+Maintain:
+
+- Arjun's investigation.
+- Meera's disappearance.
+- Mani's garage.
+- Inspector Devan.
+- Rudra Varma.
+- Selvam.
+- Evidence clues.
+- Truth/Betrayal/Unknown alignment.
+
+Improve existing missions.
+
+Every story mission must contain:
+
+- Mission introduction.
+- Objective.
+- Location.
+- Character interactions.
+- Gameplay.
+- Completion state.
+- Rewards.
+- Consequences.
+
+Add:
+
+- Animated dialogue.
+- Camera transitions.
+- Character staging.
+- Subtitles.
+- Mission notifications.
+- Optional objectives.
+- Investigation clues.
+- Mission failure and retry.
+
+Implement a cinematic dialogue system.
+
+Use a data-driven mission framework.
+
+Do not hardcode story progression into the rendering components.
+
+==================================================
+14. CINEMATIC SYSTEM
+==================================================
+
+Create a reusable cinematic camera system.
+
+Support:
+
+- Camera movement.
+- Smooth interpolation.
+- Camera tracking.
+- Character close-ups.
+- Environmental establishing shots.
+- Dialogue camera angles.
+- Mission intro sequences.
+- Mission ending sequences.
+- Fade transitions.
+- Letterboxing.
+- Subtitles.
+
+Use GSAP or an existing animation system only if compatible.
+
+Do not allow cinematics to break gameplay input.
+
+The player must regain control correctly when a cinematic finishes.
+
+==================================================
+15. OPEN-WORLD ACTIVITIES
+==================================================
+
+Preserve existing functional activities.
+
+Expand the city with:
+
+- Garage.
+- Shops.
+- Tea stalls.
+- Restaurants.
+- Street races.
+- Delivery jobs.
+- Collectibles.
+- Safe house.
+- Beach exploration.
+- Character interactions.
+- Optional missions.
+- Hidden clues.
+
+Every displayed interaction must work.
+
+Do not create decorative buttons that do nothing.
+
+==================================================
+16. VETRILINK PHONE
+==================================================
+
+Preserve the P shortcut.
+
+Preserve existing phone functions.
+
+Improve:
+
+- Opening animation.
+- Closing animation.
+- Message transitions.
+- Contact list.
+- Trust indicators.
+- Story messages.
+- Mission notifications.
+- Weather interface.
+- Sabotage information.
+- Settings.
+
+Phone UI must remain responsive.
+
+Opening the phone must correctly pause or modify gameplay according to the chosen game rules.
+
+It must not interfere with camera input.
+
+==================================================
+17. IMPOSTER MULTIPLAYER
+==================================================
+
+Preserve any existing functional multiplayer implementation.
+
+First inspect whether the project actually has:
+
+- Real networking.
+- Server communication.
+- Lobby.
+- Player synchronisation.
+- Role assignment.
+- Match management.
+
+Do not mistake local multiplayer simulation for real online multiplayer.
+
+If networking is missing, implement a separate multiplayer service using an appropriate authoritative server architecture.
+
+Support:
+
+- Eight players.
+- Seven Citizens.
+- One Imposter.
+- Lobby.
+- Player connections.
+- Player disconnections.
+- Roles.
+- Tasks.
+- Sabotage.
+- Elimination.
+- Meetings.
+- Voting.
+- Victory.
+
+Server must validate:
+
+- Roles.
+- Player actions.
+- Cooldowns.
+- Elimination range.
+- Task completion.
+- Voting.
+- Victory conditions.
+
+Keep multiplayer gameplay compatible with the existing city.
+
+Do not break single-player story mode.
+
+==================================================
+18. AUDIO AND AMBIENCE
+==================================================
+
+Create original or properly licensed audio.
+
+Implement:
+
+- Footsteps.
+- Traffic.
+- Vehicle engines.
+- Braking.
+- Rain.
+- Wind.
+- Market ambience.
+- Beach ambience.
+- Industrial machinery.
+- NPC sounds.
+- Dialogue.
+- Mission music.
+- Story sound effects.
+- Imposter notifications.
+
+Use spatial audio where practical.
+
+Avoid repeating the same sound at every location.
+
+==================================================
+19. UI AND WEBSITE ANIMATION
+==================================================
+
+Improve the entire interface.
+
+Use a coherent visual identity.
+
+Implement:
+
+- Main menu.
+- Story selection.
+- Multiplayer lobby.
+- Loading screen.
+- Pause menu.
+- Gameplay HUD.
+- Mission interface.
+- Phone.
+- Map.
+- Settings.
+- Results.
+
+Improve UI with:
+
+- Smooth transitions.
+- Animated icons.
+- Hover effects.
+- Subtle motion.
+- Loading progress.
+- Cinematic scene transitions.
+- Responsive layouts.
+
+Use CSS and GSAP where appropriate.
+
+Do not add excessive animations that make gameplay slower.
+
+Keep gameplay HUD readable.
+
+==================================================
+20. SAVE AND LOAD
+==================================================
+
+Preserve existing save/load functionality.
+
+Implement versioned save data.
+
+Save:
+
+- Story progress.
+- Mission completion.
+- Evidence collected.
+- Character trust.
+- Ending alignment.
+- Player settings.
+- Selected cosmetics.
+- Relevant progression.
+- Vehicle state where appropriate.
+
+Handle:
+
+- Missing save files.
+- Corrupted data.
+- Version migration.
+- Save failure.
+- Loading failure.
+
+Use appropriate storage for the existing architecture.
+
+Do not store sensitive user information.
+
+Do not claim cloud saves unless a backend is actually implemented.
+
+==================================================
+21. PERFORMANCE ENGINEERING
+==================================================
+
+The game must run in a normal desktop browser.
+
+Support configurable quality settings.
+
+Optimise:
+
+- Geometry.
+- Materials.
+- Textures.
+- Draw calls.
+- Shadow rendering.
+- Lighting.
+- Particles.
+- NPC updates.
+- Physics.
+- Network updates.
+- Asset loading.
+
+Use:
+
+- Instanced rendering.
+- LOD.
+- Frustum culling.
+- Texture compression.
+- Asset streaming.
+- Lazy loading.
+- Object pooling.
+- Distance-based simulation.
+
+Avoid excessive memory usage.
+
+Avoid unnecessary React re-renders of the 3D scene.
+
+Do not use React state for every physics frame.
+
+Keep frequently updated game state inside an appropriate simulation layer.
+
+Measure actual frame times.
+
+Do not claim 60 FPS without testing.
+
+==================================================
+22. TESTING AND ACCEPTANCE CRITERIA
+==================================================
+
+Create automated and manual tests.
+
+REGRESSION TESTS:
+
+1. Main menu opens.
+2. Story mode launches.
+3. Existing city districts load.
+4. Existing player controller works.
+5. Existing bus remains accessible.
+6. Vehicle damage works.
+7. Vehicle repair works.
+8. Wet grip works.
+9. Weather modes work.
+10. Phone opens with P.
+11. Phone functions work.
+12. Story chapters load.
+13. Evidence clues can be collected.
+14. Trust values persist.
+15. Ending alignment persists.
+16. Save works.
+17. Load works.
+
+GRAPHICS TESTS:
+
+1. No missing textures.
+2. No missing models.
+3. No broken materials.
+4. No severe flickering.
+5. No major clipping.
+6. Shadows behave correctly.
+7. Lighting is consistent.
+8. Quality settings change actual rendering.
+
+CHARACTER TESTS:
+
+1. Walk.
+2. Run.
+3. Jump.
+4. Turn.
+5. Collide.
+6. Interact.
+7. Enter vehicle.
+8. Exit vehicle.
+9. Animation transitions.
+10. Camera collision.
+
+VEHICLE TESTS:
+
+1. Acceleration.
+2. Braking.
+3. Steering.
+4. Suspension.
+5. Collision.
+6. Damage.
+7. Repair.
+8. Wet grip.
+9. Vehicle-specific handling.
+
+STORY TESTS:
+
+1. Mission starts.
+2. Dialogue displays.
+3. Objectives update.
+4. Clues are collected.
+5. Mission completion works.
+6. Save persists.
+7. Loading restores progress.
+
+MULTIPLAYER TESTS:
+
+1. Lobby creation.
+2. Joining.
+3. Player synchronisation.
+4. Role assignment.
+5. Task validation.
+6. Sabotage.
+7. Elimination.
+8. Reporting.
+9. Voting.
+10. Victory.
+
+==================================================
+23. DEVELOPMENT EXECUTION ORDER
+==================================================
+
+STAGE 0:
+Project inspection and backup.
+
+STAGE 1:
+Rendering pipeline and city visual improvements.
+
+STAGE 2:
+Characters and animation.
+
+STAGE 3:
+Physics and vehicles.
+
+STAGE 4:
+NPCs and city activities.
+
+STAGE 5:
+Story missions and cinematics.
+
+STAGE 6:
+Weather and environmental effects.
+
+STAGE 7:
+Phone UI and interface polish.
+
+STAGE 8:
+Multiplayer integration.
+
+STAGE 9:
+Performance optimisation.
+
+STAGE 10:
+Regression tests and release.
+
+After each stage:
+
+- Run the application.
+- Run relevant tests.
+- Fix errors.
+- Verify existing functionality.
+- Update documentation.
+
+Do not begin a new stage while the previous stage has unresolved critical failures.
+
+==================================================
+24. REQUIRED PROJECT DOCUMENTATION
+==================================================
+
+Maintain:
+
+README.md
+DEVELOPMENT_ROADMAP.md
+PROJECT_AUDIT.md
+FEATURE_INVENTORY.md
+TECHNICAL_ARCHITECTURE.md
+ASSET_SOURCES.md
+THIRD_PARTY_LICENSES.md
+TESTING_REPORT.md
+PERFORMANCE_REPORT.md
+KNOWN_LIMITATIONS.md
+
+Documentation must describe actual implementation.
+
+Never document an unimplemented feature as completed.
+
+==================================================
+25. FINAL QUALITY REQUIREMENTS
+==================================================
+
+The finished browser game must:
+
+- Launch correctly.
+- Preserve existing story content.
+- Preserve existing districts.
+- Have a polished 3D world.
+- Have proper character animations.
+- Have reliable physics.
+- Have functional vehicles.
+- Have working weather.
+- Have cinematic story missions.
+- Have working phone UI.
+- Have persistent saves.
+- Have reliable multiplayer if implemented.
+- Work with browser input.
+- Have graphics quality options.
+- Be tested on real browsers.
+- Be documented.
+
+The game must remain a browser application.
+
+Do not create a Godot project as a replacement.
+
+Do not create an Unreal project as a replacement.
+
+Do not remove React or Vite without a verified technical reason.
+
+==================================================
+26. FINAL EXECUTION INSTRUCTION
+==================================================
+
+START BY INSPECTING THE EXISTING PROJECT.
+
+Do not immediately start generating new files.
+
+First produce a concise audit.
+
+Then identify the highest-impact upgrades.
+
+Preserve the existing project.
+
+Implement upgrades incrementally.
+
+Run the application after each significant change.
+
+Use actual assets, real models, real animations, proper physics and functional interactions.
+
+If a feature is impossible within the current architecture, explain the limitation and provide a technically compatible alternative.
+
+Never fake a feature.
+
+Never claim testing that was not performed.
+
+At the end, provide:
+
+1. What changed.
+2. Files created.
+3. Files modified.
+4. Existing features preserved.
+5. New features implemented.
+6. Automated test results.
+7. Manual test results.
+8. Performance measurements.
+9. Known issues.
+10. Exact instructions to launch the game.
+
+SUCCESS CONDITION:
+
+The existing IMPOSTER: INDIAN EDITION browser game becomes a visually rich, interactive, playable Indian open-world experience with an original story, realistic characters, functional vehicles, proper physics, cinematic presentation, persistent progression and a maintainable multiplayer architecture.
+
+A screenshot, mockup or static scene is not a successful implementation.

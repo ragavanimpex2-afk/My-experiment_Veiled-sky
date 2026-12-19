@@ -1,0 +1,346 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Party Lobby &amp; Setup — IMPOSTER: Indian Edition</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f62d39e94057a053===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FFD59B',
+        'on-primary': '#442B00',
+        'primary-container': '#FFB020',
+        'on-primary-container': '#3B2400',
+        'secondary': '#4FDBC8',
+        'on-secondary': '#003731',
+        'secondary-container': '#04B4A2',
+        'on-secondary-container': '#002823',
+        'tertiary': '#A0E6FF',
+        'on-tertiary': '#003542',
+        'tertiary-container': '#00D1FC',
+        'on-tertiary-container': '#003542',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#181210',
+        'on-background': '#EDE0DC',
+        'surface': '#181210',
+        'surface-dim': '#130D0B',
+        'surface-bright': '#3F3835',
+        'surface-container-lowest': '#130D0B',
+        'surface-container-low': '#201A18',
+        'surface-container': '#251E1C',
+        'surface-container-high': '#2F2826',
+        'surface-container-highest': '#3B3331',
+        'on-surface': '#EDE0DC',
+        'surface-variant': '#524533',
+        'on-surface-variant': '#D7C4AD',
+        'outline': '#9F8E79',
+        'outline-variant': '#524533',
+        'inverse-surface': '#EDE0DC',
+        'inverse-on-surface': '#362F2C',
+        'inverse-primary': '#815600',
+        'success': '#4ADE80',
+        'on-success': '#052E16',
+        'warning': '#FBBF24',
+        'on-warning': '#451A03',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Outfit"', 'sans-serif'],
+        'headline': ['"Outfit"', 'sans-serif'],
+        'title': ['"Outfit"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '52px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-lg': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Party Shell Header -->
+    <header class="border-b border-outline-variant bg-surface-container-lowest">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-md">
+          <div class="w-10 h-10 rounded bg-primary-container text-on-primary-container border border-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">theater_comedy</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-on-surface leading-none" data-design-text-token="title-lg">IMPOSTER: INDIAN EDITION</span>
+            <span class="font-label text-label-sm text-primary" data-design-text-token="label-sm">LOCAL PASS &amp; PLAY · WINDOWS DESKTOP</span>
+          </div>
+        </div>
+
+        <nav aria-label="Match navigation" class="flex items-center gap-gutter-sm">
+          <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-surface-container-highest text-secondary border border-secondary">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">directions_car</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">5-Min Winner Reward Ready</span>
+          </span>
+
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Audio settings" class="inline-flex items-center justify-center w-10 h-10 rounded bg-surface-container-high text-on-surface border border-outline-variant hover:border-outline hover:bg-surface-bright focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">volume_up</span>
+          </button>
+
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Game settings" class="inline-flex items-center justify-center w-10 h-10 rounded bg-surface-container-high text-on-surface border border-outline-variant hover:border-outline hover:bg-surface-bright focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">tune</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Asymmetric Split Lobby -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-page-margin py-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+      <!-- Left 7 Columns: 3-8 Player Roster -->
+      <section class="lg:col-span-7 flex flex-col gap-gutter-lg" aria-labelledby="roster-heading">
+        <div class="relative rounded-md overflow-hidden border border-outline-variant bg-surface-container-low">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrC8ewMhEtb7xbDk4CaJUMSxiGpLr01nQ_gAaX0Y12kotNqRbgKWIjePFAF1-FtOZXIicjcxw9DumpbOZM3lTGlOcB4ekXB50RnzdLUfJ_Uh4VQrbNm7znN9N9VeEXQuz1pZc-UOS74TuuvDGc6mwZMqpKAFpwb4U8xC7PEGcEGhjWbaIVqSOlahVi4p0B2Jwn5lF81EM-KLkKZJfIxy-b_R20RpwPdt2S32yrwRtWVPC1kNxMn2h_lYG6Y-8Cro" alt="Stylized South Indian coastal town at twilight" class="w-full h-44 object-cover" data-stitch-original-src="fc0dd003ded85d3d===../../images/lobby_coastal_banner.jpg">
+          <div class="absolute inset-0 bg-surface-dim/75 flex flex-col justify-end p-gutter-lg">
+            <div class="flex flex-wrap items-end justify-between gap-gutter-md">
+              <div class="min-w-0 flex-1">
+                <h1 id="roster-heading" class="font-display text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+                  Gather Your Crew
+                </h1>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Configure 3 to 8 local players. The winner unlocks 5 minutes of solo free roam in Malabar Cove.
+                </p>
+              </div>
+              <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-mono">
+                <span class="text-mono-sm tabular-nums" data-design-text-token="mono-sm">6 / 8 PLAYERS</span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Player Seat Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <!-- Player 1 (Host) -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-low rounded-md border border-primary p-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-10 h-10 rounded bg-primary-container text-on-primary-container flex items-center justify-center font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">
+                01
+              </div>
+              <div class="flex flex-col">
+                <span class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Arjun Nair</span>
+                <span class="font-label text-label-sm text-primary" data-design-text-token="label-sm">Party Host · Device Keeper</span>
+              </div>
+            </div>
+            <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Active player" class="inline-block w-2.5 h-2.5 rounded-full bg-success"></span>
+          </article>
+
+          <!-- Player 2 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-low rounded-md border border-outline-variant p-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-10 h-10 rounded bg-surface-container-highest text-on-surface flex items-center justify-center font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">
+                02
+              </div>
+              <div class="flex flex-col">
+                <span class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Priya Menon</span>
+                <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Seat Ready</span>
+              </div>
+            </div>
+            <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Remove Priya Menon" class="inline-flex items-center justify-center w-8 h-8 rounded bg-surface-container-high text-on-surface-variant border border-outline-variant hover:border-outline hover:text-on-surface transition-colors duration-state-change cursor-pointer">
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">close</span>
+            </button>
+          </article>
+
+          <!-- Player 3 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-low rounded-md border border-outline-variant p-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-10 h-10 rounded bg-surface-container-highest text-on-surface flex items-center justify-center font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">
+                03
+              </div>
+              <div class="flex flex-col">
+                <span class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Vikram Iyer</span>
+                <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Seat Ready</span>
+              </div>
+            </div>
+            <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Remove Vikram Iyer" class="inline-flex items-center justify-center w-8 h-8 rounded bg-surface-container-high text-on-surface-variant border border-outline-variant hover:border-outline hover:text-on-surface transition-colors duration-state-change cursor-pointer">
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">close</span>
+            </button>
+          </article>
+
+          <!-- Player 4 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-low rounded-md border border-outline-variant p-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-10 h-10 rounded bg-surface-container-highest text-on-surface flex items-center justify-center font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">
+                04
+              </div>
+              <div class="flex flex-col">
+                <span class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Kavya Rao</span>
+                <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Seat Ready</span>
+              </div>
+            </div>
+            <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Remove Kavya Rao" class="inline-flex items-center justify-center w-8 h-8 rounded bg-surface-container-high text-on-surface-variant border border-outline-variant hover:border-outline hover:text-on-surface transition-colors duration-state-change cursor-pointer">
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">close</span>
+            </button>
+          </article>
+
+          <!-- Player 5 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-low rounded-md border border-outline-variant p-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-10 h-10 rounded bg-surface-container-highest text-on-surface flex items-center justify-center font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">
+                05
+              </div>
+              <div class="flex flex-col">
+                <span class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Rohan Shetty</span>
+                <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Seat Ready</span>
+              </div>
+            </div>
+            <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Remove Rohan Shetty" class="inline-flex items-center justify-center w-8 h-8 rounded bg-surface-container-high text-on-surface-variant border border-outline-variant hover:border-outline hover:text-on-surface transition-colors duration-state-change cursor-pointer">
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">close</span>
+            </button>
+          </article>
+
+          <!-- Player 6 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-low rounded-md border border-outline-variant p-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-10 h-10 rounded bg-surface-container-highest text-on-surface flex items-center justify-center font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">
+                06
+              </div>
+              <div class="flex flex-col">
+                <span class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Ananya Krishnan</span>
+                <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Seat Ready</span>
+              </div>
+            </div>
+            <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Remove Ananya Krishnan" class="inline-flex items-center justify-center w-8 h-8 rounded bg-surface-container-high text-on-surface-variant border border-outline-variant hover:border-outline hover:text-on-surface transition-colors duration-state-change cursor-pointer">
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">close</span>
+            </button>
+          </article>
+        </div>
+
+        <!-- Add Player Action -->
+        <div class="flex items-center justify-between gap-gutter-md pt-gutter-sm">
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+            Up to 2 more players can join on this device before starting.
+          </p>
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded bg-secondary-container text-on-secondary-container border border-secondary hover:bg-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-secondary transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person_add</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Add Player</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Right 5 Columns: Match Rules & Secret Word Pack -->
+      <aside class="lg:col-span-5 flex flex-col gap-gutter-lg" aria-label="Match configuration">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-lg">
+          <header class="flex items-center justify-between gap-gutter-sm border-b border-outline-variant pb-gutter-md">
+            <div>
+              <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Match Rules</h2>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Pass-the-device deduction setup</p>
+            </div>
+            <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">gavel</span>
+          </header>
+
+          <div class="grid grid-cols-2 gap-gutter-md">
+            <div class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">IMPOSTERS</span>
+              <span class="font-mono text-mono-lg text-error tabular-nums" data-design-text-token="mono-lg">01</span>
+              <span class="font-body text-body-md text-outline" data-design-text-token="body-md">Recommended for 6</span>
+            </div>
+            <div class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">DISCUSSION</span>
+              <span class="font-mono text-mono-lg text-secondary tabular-nums" data-design-text-token="mono-lg">02:30</span>
+              <span class="font-body text-body-md text-outline" data-design-text-token="body-md">Per voting round</span>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-wider" data-design-text-token="label-sm">Secret Word Pack</span>
+
+            <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="bg-surface-container-high rounded-md border border-primary p-gutter-md flex items-center justify-between gap-gutter-md cursor-pointer">
+              <div class="flex flex-col">
+                <span class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Malabar Coast &amp; Street Food</span>
+                <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Filter Kaapi, Fort Kochi, Auto-Rickshaw, Marina Beach</span>
+              </div>
+              <span class="material-symbols-outlined text-primary" aria-hidden="true">check_circle</span>
+            </div>
+
+            <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="bg-surface-container-low rounded-md border border-outline-variant hover:border-outline p-gutter-md flex items-center justify-between gap-gutter-md transition-colors duration-state-change cursor-pointer">
+              <div class="flex flex-col">
+                <span class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">South Indian Cinema</span>
+                <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Single-screen theatres, interval snacks, iconic stunts</span>
+              </div>
+              <span class="material-symbols-outlined text-outline" aria-hidden="true">radio_button_unchecked</span>
+            </div>
+          </div>
+
+          <div class="bg-surface-container-lowest border border-outline-variant rounded p-gutter-md flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-secondary text-headline-md" aria-hidden="true">emoji_events</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Winner Reward: Malabar Cove</span>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Surviving winner immediately enters a 5-minute solo 3D coastal city with drivable cars, bikes, and auto-rickshaws.
+              </p>
+            </div>
+          </div>
+
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded bg-primary-container text-on-primary-container border border-primary hover:bg-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">play_arrow</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Deal Secret Roles &amp; Start Match</span>
+          </button>
+        </article>
+      </aside>
+    </main>
+  </div>
+
+
+</body></html>

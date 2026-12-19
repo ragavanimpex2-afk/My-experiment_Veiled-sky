@@ -1,0 +1,6 @@
+{
+  "name": "IMPOSTER: Indian Edition",
+  "description": "Local pass-and-play social deduction party game with a 5-minute solo 3D Malabar Cove open-world reward featuring drivable auto-rickshaws, scooters, and heritage sedans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
